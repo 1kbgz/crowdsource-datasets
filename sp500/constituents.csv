@@ -39,7 +39,6 @@ APH,Amphenol,Information Technology,Electronic Components
 APO,Apollo Global Management,Financials,Asset Management & Custody Banks
 APP,AppLovin,Communication Services,Advertising
 APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs
 ARES,Ares Management,Financials,Asset Management & Custody Banks
 ATO,Atmos Energy,Utilities,Gas Utilities
 AVGO,Broadcom,Information Technology,Semiconductors
@@ -281,6 +280,7 @@ LIN,Linde plc,Materials,Industrial Gases
 LITE,Lumentum,Information Technology,Communications Equipment
 LLY,Lilly (Eli),Health Care,Pharmaceuticals
 LMT,Lockheed Martin,Industrials,Aerospace & Defense
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation
 LNT,Alliant Energy,Utilities,Electric Utilities
 LOW,Lowe's,Consumer Discretionary,Home Improvement Retail
 LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment
@@ -307,7 +307,6 @@ MLM,Martin Marietta Materials,Materials,Construction Materials
 MMM,3M,Industrials,Industrial Conglomerates
 MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
 MO,Altria,Consumer Staples,Tobacco
-MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals
 MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing
 MPWR,Monolithic Power Systems,Information Technology,Semiconductors
 MRK,Merck & Co.,Health Care,Pharmaceuticals
@@ -391,6 +390,7 @@ RJF,Raymond James Financial,Financials,Investment Banking & Brokerage
 RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance
 RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
 RMD,ResMed,Health Care,Health Care Equipment
+ROIV,Roivant Sciences,Health Care,Biotechnology
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments
